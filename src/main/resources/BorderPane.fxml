@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ColorPicker?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.BorderPane">
+   <children>
+      <BorderPane layoutY="1.0" prefHeight="394.0" prefWidth="600.0">
+         <top>
+            <Button mnemonicParsing="false" text="Button" BorderPane.alignment="CENTER" />
+         </top>
+         <left>
+            <CheckBox mnemonicParsing="false" text="CheckBox" BorderPane.alignment="CENTER" />
+         </left>
+         <center>
+            <ColorPicker BorderPane.alignment="CENTER" />
+         </center>
+         <right>
+            <ComboBox prefWidth="150.0" BorderPane.alignment="CENTER" />
+         </right>
+         <bottom>
+            <PasswordField BorderPane.alignment="CENTER" />
+         </bottom>
+      </BorderPane>
+   </children>
+</AnchorPane>
